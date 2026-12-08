@@ -86,6 +86,9 @@ The dashboard includes:
 
 ## Project Outcome
 This project demonstrates practical skills in Excel-based data cleaning, data analysis, PivotTables, data visualisation, KPI reporting and interactive dashboard development.
+## Dashboard Preview
+
+![Sales Analysis Dashboard](sales-dashboard-overview.png)
 
 ## Author
 Saranya S.
